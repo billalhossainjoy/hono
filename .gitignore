@@ -15,6 +15,12 @@ dist/
 node_modules/
 .wrangler
 
+# local libsql / turso dev database
+local.db
+local.db-*
+*.db
+*.db-journal
+
 # env
 .env
 .env.production
